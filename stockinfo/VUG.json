@@ -4,9 +4,9 @@
   "logo": "https://finance.vietstock.vn/image/VUG",
   "vnName": "VUG",
   "enName": "VIet Uc Seafood Join Stock Company",
-  "foundDate": "1900-01-01",
-  "taxCode": "",
-  "registrationCode": "",
+  "foundDate": "2005-10-05",
+  "taxCode": "3400322504",
+  "registrationCode": "3400322504",
   "vnAddress": "Km 1595 QL 1A, Vĩnh Hảo, Lâm Đồng, VIỆT NAM",
   "enAddress": "Lam Dong, VIETNAM",
   "phone": "+84 (263) 38247788",
@@ -17,5 +17,18 @@
   "vnSummary": "",
   "enSummary": "",
   "companyId": "15052",
-  "industry_classification": []
+  "industry_classification": [
+    {
+      "vietnameseName": "Hàng tiêu dùng"
+    },
+    {
+      "vietnameseName": "Thực phẩm & Đồ uống"
+    },
+    {
+      "vietnameseName": "Sản xuất thực phẩm"
+    },
+    {
+      "vietnameseName": "Sản xuất thực phẩm"
+    }
+  ]
 }
