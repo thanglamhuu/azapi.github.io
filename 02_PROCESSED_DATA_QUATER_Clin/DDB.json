@@ -1,0 +1,301 @@
+{
+  "fiscalDates": [
+    "2024-09-30",
+    "2024-12-31",
+    "2025-03-31",
+    "2025-06-30",
+    "2025-09-30",
+    "2025-12-31",
+    "2026-03-31",
+    "2026-06-30",
+    "2026-09-30"
+  ],
+  "newFiscalDate": [
+    "2025-09-30",
+    "2025-12-31",
+    "2026-03-31",
+    "2026-06-30",
+    "2026-09-30"
+  ],
+  "newFiscalDateQuarter": [
+    "2025-09-30",
+    "2025-12-31",
+    "2026-03-31",
+    "2026-06-30",
+    "2026-09-30"
+  ],
+  "tiLeNovayRongVcsh": [
+    76,
+    78,
+    58,
+    38,
+    52
+  ],
+  "tiLePhaiThuTaiSan": [
+    31,
+    47,
+    37,
+    23,
+    30
+  ],
+  "tsTienTuongDuongTienDTTCNH": [
+    12,
+    1,
+    32,
+    62,
+    42
+  ],
+  "tsKhoanPhaiThu": [
+    104,
+    157,
+    119,
+    72,
+    91
+  ],
+  "tsHangTonKho": [
+    173,
+    131,
+    123,
+    131,
+    133
+  ],
+  "tsTaiSanCoDinh": [
+    44,
+    43,
+    42,
+    41,
+    40
+  ],
+  "tsTaiSanDoDangDaiHan": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "tsKhac": [
+    1,
+    0,
+    3,
+    2,
+    2
+  ],
+  "nvVonChuSoHuu": [
+    152,
+    153,
+    153,
+    153,
+    153
+  ],
+  "nvVayNganHan": [
+    129,
+    121,
+    121,
+    120,
+    121
+  ],
+  "nvVayDaiHanTPCD": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "nvMuaTraTienTruocDtChuaTH": [
+    5,
+    21,
+    20,
+    3,
+    3
+  ],
+  "nvKhac": [
+    47,
+    37,
+    26,
+    32,
+    30
+  ],
+  "nvTileVayRongVCSHQ": [
+    76,
+    78,
+    58,
+    38,
+    52
+  ],
+  "tangTruongDoanhSoThuanYoY": [
+    17,
+    -3,
+    -32,
+    -94,
+    -100
+  ],
+  "tangTruongDoanhThuanKep": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "tangTruongDoanhThuanKepNum": null,
+  "doanhSoThuan": [
+    100,
+    107,
+    49,
+    7,
+    0
+  ],
+  "tangTruongLNSTYoY": [
+    -16,
+    -95,
+    -32,
+    -81,
+    -153
+  ],
+  "tangTruongLNSTCtyMeNam": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "tangTruongLNSTCtyMe5Year": 0,
+  "lnst": [
+    2,
+    0,
+    1,
+    0,
+    -1
+  ],
+  "bienLoiNhuanGop": [
+    4,
+    7,
+    6,
+    -129,
+    null
+  ],
+  "bienLoiNhuanRong": [
+    2,
+    0,
+    1,
+    1,
+    null
+  ],
+  "ROACuoiKy": [
+    0.7,
+    0.9,
+    0.9,
+    0.8,
+    0
+  ],
+  "ROECuoiKy": [
+    1,
+    2,
+    2,
+    2,
+    0
+  ],
+  "lastQuaterPrice": 0,
+  "choNhanGiaRaPE": -86.89374415730084,
+  "choNhanGiaRaPB": 0.07855982808173782,
+  "choNhanGiaRaPS": 0.07368001644701241,
+  "PE": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "PETb": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "PB": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "PBTb": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "PS": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "PSTb": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "soCoPhieuLuuHanh": 12000000,
+  "isNganHang": false,
+  "isChungKhoan": false,
+  "tangTruongHangTonKhoKep": null,
+  "lctThuanHDSXKD": [
+    36,
+    -6,
+    1,
+    29,
+    -21
+  ],
+  "lctThuanHDDauTu": [
+    -28,
+    14,
+    0,
+    -29,
+    29
+  ],
+  "lctThuanHDTC": [
+    -8,
+    -8,
+    0,
+    0,
+    1
+  ],
+  "lctThuanTrongKy": [
+    0,
+    0,
+    1,
+    -1,
+    9
+  ],
+  "hangTonKho": [
+    173,
+    131,
+    123,
+    131,
+    133
+  ],
+  "hangTonKhoVongQuay": [
+    2,
+    2.1,
+    2.3,
+    1.8,
+    1.2
+  ],
+  "coTucLNST": [
+    3
+  ],
+  "coTucDaTra": [
+    0
+  ],
+  "coTucTiLeDaTra": [
+    0
+  ],
+  "newFiscalDateYear": [
+    "2025-12-31"
+  ]
+}
