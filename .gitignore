@@ -1,0 +1,46 @@
+# ============================================================================
+# CDN1 công khai (finbook.com.vn/cdn1): KHÔNG đẩy file dữ liệu dạng thường.
+# Web chỉ đọc bản mã hoá (EJSON1) do azapi2023/8_MaHoaDuLieuPublic.js tạo.
+# File thường vẫn nằm ở máy để các script sinh dữ liệu đọc/ghi như cũ.
+# ============================================================================
+
+# Đã có bản mã hoá: stockinfo -> estockinfo, stockInfo2 -> estockInfo2, bctc -> ebctc,
+# bctc-cff -> ebctc-cff, cff-bctn -> ecff-bctn, trungViNH.json -> trungViNHe,
+# SortedVnIndex.csv -> SortedVnIndexe, stpcmd1.json -> stpcmd1e
+/stockinfo/
+/stockInfo2/
+/bctc/
+/bctc-cff/
+/cff-bctn/
+/trungViNH.json
+/SortedVnIndex.csv
+/stpcmd1.json
+
+# Chứa email người dùng: chỉ công bố getcodeule (mã băm SHA-256 của email, đã mã hoá)
+/getcodeul.csv
+
+# Dữ liệu thường web không dùng (web dùng bản mã hoá hoặc không dùng nữa)
+/02_PROCESSED_DATA_ANNUAL_Clin/
+/02_PROCESSED_DATA_QUATER_Clin/
+/PRICE/
+/cafef_vhgia/
+/cocaucodong/
+/Dlcu/
+/ttck/
+/TH_AZ_DATA_ANNUAL.json
+/TH_AZ_DATA_QUARTER.json
+/DataAnnual.csv
+/VnIndexhis.csv
+/vnihisc.json
+/dlbc250321.json
+/nganhnh_dlbc.json
+/nhrd.json
+/nhrdV2Clean.json
+/itemCodeList.json
+/stocks.json
+/stocksFin*.json
+/stocksShortCK.json
+/stocksShortHNX.json
+/stocksShortHOSE.json
+/stocksShortNH.json
+/stocksShortUPCOM.json
